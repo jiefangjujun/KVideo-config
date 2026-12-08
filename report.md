@@ -1,6 +1,6 @@
 # 🎬 API 健康巡检报告
 
-> **更新时间：** 2026-12-07 07:01 CST | **检测关键字：** 斗罗大陆
+> **更新时间：** 2026-12-08 13:30 CST | **检测关键字：** 斗罗大陆
 
 | 状态 | 资源名称 | 优先级 | 成功率 | 最近7天趋势 | 源站地址 | 备注 |
 | :--- | :--- | :---: | :---: | :--- | :--- | :--- |
@@ -8,8 +8,8 @@
 | ✅ | **猫眼资源 · 秒开** | 1 | 100.0% | `✅✅✅✅✅✅✅` | [api.maoyanapi.top](https://api.maoyanapi.top/api.php/provide/vod) | - |
 | ✅ | **红牛资源 · 高响应** | 1 | 100.0% | `✅✅✅✅✅✅✅` | [www.hongniuzy2.com](https://www.hongniuzy2.com/api.php/provide/vod) | - |
 | ✅ | **魔都资源 · 高码率** | 1 | 100.0% | `✅✅✅✅✅✅✅` | [www.mdzyapi.com](https://www.mdzyapi.com/api.php/provide/vod) | - |
-| ✅ | **极速资源 · 覆盖广** | 5 | 95.8% | `✅✅✅✅✅✅✅` | [jszyapi.com](https://jszyapi.com/api.php/provide/vod) | - |
-| ✅ | **光速资源 · 备用** | 10 | 87.5% | `✅✅✅✅✅✅✅` | [api.guangsuapi.com](https://api.guangsuapi.com/api.php/provide/vod) | - |
+| ✅ | **极速资源 · 覆盖广** | 5 | 96.0% | `✅✅✅✅✅✅✅` | [jszyapi.com](https://jszyapi.com/api.php/provide/vod) | - |
+| ✅ | **光速资源 · 备用** | 10 | 88.0% | `✅✅✅✅✅✅✅` | [api.guangsuapi.com](https://api.guangsuapi.com/api.php/provide/vod) | - |
 
 
 ### 💡 状态说明
@@ -688,6 +688,35 @@
   },
   {
     "date": "2026-12-06",
+    "results": [
+      {
+        "api": "https://ikunzyapi.com/api.php/provide/vod",
+        "success": true
+      },
+      {
+        "api": "https://api.maoyanapi.top/api.php/provide/vod",
+        "success": true
+      },
+      {
+        "api": "https://jszyapi.com/api.php/provide/vod",
+        "success": true
+      },
+      {
+        "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+        "success": true
+      },
+      {
+        "api": "https://api.guangsuapi.com/api.php/provide/vod",
+        "success": true
+      },
+      {
+        "api": "https://www.mdzyapi.com/api.php/provide/vod",
+        "success": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
     "results": [
       {
         "api": "https://ikunzyapi.com/api.php/provide/vod",
