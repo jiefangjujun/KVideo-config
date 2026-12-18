@@ -8,14 +8,6 @@
     "priority": 1
   },
   {
-    "id": "maoyan",
-    "name": "猫眼资源 · 秒开",
-    "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 1
-  },
-  {
     "id": "hongniu",
     "name": "红牛资源 · 高响应",
     "baseUrl": "https://www.hongniuzy2.com/api.php/provide/vod",
@@ -46,5 +38,14 @@
     "group": "normal",
     "enabled": true,
     "priority": 5
+  },
+  {
+    "id": "maoyan",
+    "name": "猫眼资源 · 秒开",
+    "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
+    "group": "normal",
+    "enabled": false,
+    "priority": 101,
+    "_comment": "超时/宕机"
   }
 ]
