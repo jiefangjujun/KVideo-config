@@ -44,8 +44,7 @@
     "name": "猫眼资源 · 秒开",
     "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
     "group": "normal",
-    "enabled": false,
-    "priority": 114,
-    "_comment": "超时/宕机"
+    "enabled": true,
+    "priority": 10
   }
 ]

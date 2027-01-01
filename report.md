@@ -1,6 +1,6 @@
 # 🎬 API 健康巡检报告
 
-> **更新时间：** 2027-01-01 06:26 CST | **检测关键字：** 斗罗大陆
+> **更新时间：** 2027-01-02 06:30 CST | **检测关键字：** 斗罗大陆
 
 | 状态 | 资源名称 | 优先级 | 成功率 | 最近7天趋势 | 源站地址 | 备注 |
 | :--- | :--- | :---: | :---: | :--- | :--- | :--- |
@@ -9,7 +9,7 @@
 | ✅ | **红牛资源 · 高响应** | 1 | 100.0% | `✅✅✅✅✅✅✅` | [www.hongniuzy2.com](https://www.hongniuzy2.com/api.php/provide/vod) | - |
 | ✅ | **光速资源 · 备用** | 1 | 100.0% | `✅✅✅✅✅✅✅` | [api.guangsuapi.com](https://api.guangsuapi.com/api.php/provide/vod) | - |
 | ✅ | **魔都资源 · 高码率** | 1 | 100.0% | `✅✅✅✅✅✅✅` | [www.mdzyapi.com](https://www.mdzyapi.com/api.php/provide/vod) | - |
-| 🚨 | **猫眼资源 · 秒开** | 114 | 53.3% | `❌❌❌❌❌❌❌` | [api.maoyanapi.top](https://api.maoyanapi.top/api.php/provide/vod) | 超时/宕机 |
+| ✅ | **猫眼资源 · 秒开** | 10 | 53.3% | `❌❌❌❌❌❌✅` | [api.maoyanapi.top](https://api.maoyanapi.top/api.php/provide/vod) | - |
 
 
 ### 💡 状态说明
@@ -19,35 +19,6 @@
 
 ```json
 [
-  {
-    "date": "2026-12-02",
-    "results": [
-      {
-        "api": "https://ikunzyapi.com/api.php/provide/vod",
-        "success": true
-      },
-      {
-        "api": "https://api.maoyanapi.top/api.php/provide/vod",
-        "success": true
-      },
-      {
-        "api": "https://jszyapi.com/api.php/provide/vod",
-        "success": true
-      },
-      {
-        "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-        "success": true
-      },
-      {
-        "api": "https://api.guangsuapi.com/api.php/provide/vod",
-        "success": true
-      },
-      {
-        "api": "https://www.mdzyapi.com/api.php/provide/vod",
-        "success": true
-      }
-    ]
-  },
   {
     "date": "2026-12-03",
     "results": [
@@ -870,6 +841,35 @@
       {
         "api": "https://api.maoyanapi.top/api.php/provide/vod",
         "success": false
+      },
+      {
+        "api": "https://jszyapi.com/api.php/provide/vod",
+        "success": true
+      },
+      {
+        "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+        "success": true
+      },
+      {
+        "api": "https://api.guangsuapi.com/api.php/provide/vod",
+        "success": true
+      },
+      {
+        "api": "https://www.mdzyapi.com/api.php/provide/vod",
+        "success": true
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "results": [
+      {
+        "api": "https://ikunzyapi.com/api.php/provide/vod",
+        "success": true
+      },
+      {
+        "api": "https://api.maoyanapi.top/api.php/provide/vod",
+        "success": true
       },
       {
         "api": "https://jszyapi.com/api.php/provide/vod",
